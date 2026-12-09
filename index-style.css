@@ -1,0 +1,17 @@
+body {
+    background-image: url(obmc_project2_BGhomepage.png);
+    background-size: cover;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: white;
+}
+
+#navbar1 {
+    background-color: rgb(11, 29, 50);
+}
+
+#welcome {
+    width: 502px;
+
+}
